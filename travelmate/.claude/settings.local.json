@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan:*)",
+      "Bash(if not exist \"database\\database.sqlite\" type nul)",
+      "Bash(test:*)",
+      "Bash(touch:*)",
+      "Bash(php check_users.php:*)",
+      "Bash(del:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
